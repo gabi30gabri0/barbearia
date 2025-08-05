@@ -1,0 +1,55 @@
+<!DOCTYPE html> 
+<html lang="pt-br">
+
+ <head>
+    <meta charset="UTF-8">
+    <title> Primeiro Programa! </title>
+    <link rel="stylesheet" href="style.css">
+ </head>
+
+  <body>
+        <div class="principal">
+        <h1> Barbearia Faria!!! </h1>
+        <img id="banner" src="banner.jpg">
+        <h2 class="subtitulo"> A melhor da região!</h2>
+        <p> nossa barbearia esta pronta para atendê-los da melhor forma possivel,
+            com altissima qualidade e sofisticação.<br>
+            
+                <p>
+                 <br>
+        "proporcionar auto estima e
+        qualidade para nossos clientes" </p>
+        </div>
+
+
+        <div class="beneficios">
+       <h3 class="titulo-centralizado">Benefícios</h3>
+        <ul>
+            <li class="itens"> Atendimento aos Clientes</li>
+            <li class="itens"> Espaço Diferenciado</li>
+            <li class="itens"> Profissionais Qualificados</li>
+            <li class="itens"> Ótima Localização</li>
+        </ul>
+         
+        <img id="beneficios"src="beneficios.jpg">
+       
+        </div>
+        <div class="agendamento">
+            <h2 class="titulo-centralizado">Agende seu Horário</h2>
+            <form id="form-agendamento">
+
+                <label for="data">Selecione a Data:</label>
+                <input type="date" id="data" name="data" required>
+
+                <label for="hora">Selecione seu Horário:</label>
+                <input type="time" id="hora" name="hora" required>
+             
+                <button type="submit" id="agendar">Agendar</button>
+            </form>
+           <p id="mensagem-sucesso" style="display: none;"> Horário agendado com mensagem-sucesso </p>
+        
+     </div>
+     <script src="script.js"></script>
+</body>
+
+</html>
